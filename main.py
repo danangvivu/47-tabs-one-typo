@@ -10,6 +10,9 @@ The line (115 characters): an agent opens 47 tabs to fix the typo
 holding his unsaved resignation letter. The loss is already paid,
 past tense, inside one frozen image: 47 tabs open, one typo, one
 tab closed too many. Lessons 70/114/119/120/128/133/134/140/145.
+Blind A/B (Lesson 82/131, independent judge): entry won 2/2 vs the
+winner-level baseline (missed Lisbon flight) — submitted as built,
+no swap.
 """
 
 import os
